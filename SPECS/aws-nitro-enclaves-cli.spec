@@ -20,7 +20,7 @@
 
 Summary:    AWS Nitro Enclaves tools for managing enclaves
 Name:       aws-nitro-enclaves-cli
-Version:    1.5.4
+Version:    1.5.5
 Release:    0%{?dist}
 
 License:    Apache 2.0
@@ -195,6 +195,9 @@ fi
 %{ne_include_dir}/*
 
 %changelog
+* Wed Dec 16 2026 Jasper Wise <jaspwise@amazon.co.uk> - 1.5.5-0
+- Fix file descriptor leaks in enclave_proc_command_send_all
+
 * Fri Dec 04 2026 Connor Williamson <connordw@amazon.com> - 1.5.4-0
 - enclave_build: Do not follow symlinks in the Docker build context
 
